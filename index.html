@@ -76,6 +76,19 @@
   }
   .role em{color:var(--signal);font-style:normal;font-weight:600;}
 
+  .resume-actions{margin-top:24px;}
+  .resume-button{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    min-height:48px;max-width:100%;padding:12px 18px;
+    border:1px solid transparent;border-radius:4px;
+    background:var(--signal);color:var(--blueprint-deep);
+    font-weight:700;font-size:15px;line-height:1.4;
+    transition:background-color .15s ease;
+  }
+  .resume-button:hover{background:#FF9B73;border-color:transparent;}
+  .resume-button:focus-visible{outline:2px solid #fff;outline-offset:4px;}
+  @media (prefers-reduced-motion:reduce){.resume-button{transition:none;}}
+
   .schematic{width:100%;height:auto;opacity:0;transform:translateY(6px);animation:draw-in 900ms ease-out 200ms forwards;}
   @keyframes draw-in{to{opacity:1;transform:translateY(0);}}
   @media (prefers-reduced-motion: reduce){.schematic{animation:none;opacity:1;transform:none;}}
@@ -156,6 +169,11 @@
       <div>
         <h1>Shengnan<br>"Anio" Zhang</h1>
         <p class="role">I build robots and the software that lets them see, move and make decisions — from <em>SLAM navigation</em> to reinforcement‑learning policies that walk on real hardware.</p>
+        <div class="resume-actions">
+          <a class="resume-button" href="./resume.pdf" target="_blank" rel="noopener" type="application/pdf" aria-label="View résumé (PDF, opens in a new tab)">
+            View résumé (PDF) <span aria-hidden="true">↗</span>
+          </a>
+        </div>
       </div>
       <svg class="schematic" viewBox="0 0 340 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Line schematic of a wheeled robot with a depth camera and dimension markers">
         <g fill="none" stroke="var(--line)" stroke-width="1.4">
